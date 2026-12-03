@@ -1,0 +1,19 @@
+{
+    "segment_performance_join": [
+        {
+            "segment": "Enterprise",
+            "tx_count": 5,
+            "total_revenue": 8400.0
+        },
+        {
+            "segment": "SMB",
+            "tx_count": 3,
+            "total_revenue": 3200.0
+        }
+    ],
+    "regression_forecast": {
+        "equation": "y = 620.0x + 1350.0",
+        "next_day": 5,
+        "predicted_revenue": 4450.0
+    }
+}
