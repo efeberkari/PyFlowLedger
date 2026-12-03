@@ -1,0 +1,11 @@
+tx_id,day_index,customer_id,category,amount
+TX001,1,CUST_A,Cloud,1200.00
+TX002,1,CUST_B,Security,800.00
+TX002,1,CUST_B,Security,800.00
+TX003,2,CUST_C,Network,1500.00
+TX004,2,CUST_A,Cloud,1100.00
+TX005,3,CUST_D,Security,2200.00
+TX006,3,CUST_B,Support,900.00
+TX007,4,CUST_A,Cloud,2600.00
+TX008,4,CUST_C,Network,-450.00
+TX009,4,CUST_D,Security,1300.00
